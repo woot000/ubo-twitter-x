@@ -121,8 +121,9 @@ x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Add 
 
 !! PROFILE
 ! Block 'Get verified' advertisement on own profile
-x.com##[class="css-g5y9jx r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-1ceczpf r-lp5zef r-3o4zer r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/premium_sign_up"]:upward(4)
-x.com##[class="css-g5y9jx r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-k200y r-knv0ih r-2yi16 r-1qi8awa r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/premium_sign_up"]:upward(4)
+x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Get verified for boosted replies, analytics, ad-free browsing, and more. Upgrade your profile now."):upward([class="css-g5y9jx r-1xpp3t0"])
+! Block 'Get verified' advertisement on other verified profiles
+x.com##[data-testid="verified_profile_visitor_upsell"]
 ! Block 'X Money' button on own profile
 x.com##[class="css-g5y9jx r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-6gpygo r-1wron08 r-2yi16 r-1qi8awa r-1loqt21 r-o7ynqc r-6416eg r-1ny4l3l"][aria-label="X Money"]
 
