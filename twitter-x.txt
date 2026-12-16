@@ -77,7 +77,7 @@ x.com##span:has-text("Get verified"):upward(a[data-slot="xds-button"])
 ! Block 'Get verified' advertisement on other verified profiles
 x.com##p:has-text("Get verified like"):upward(div[class="mx-4 my-3"])
 ! Block 'X Money' button on own profile
-x.com##button[aria-label="Send money"][data-slot="xds-button"]
+x.com##button[aria-label="X Money"][data-slot="xds-button"]
 
 ! Block 'Edit with Imagine' button over banner on 'Edit profile' menu
 x.com##button[aria-label="Edit with Imagine"]
@@ -86,7 +86,7 @@ x.com##span:has-text("Work experience"):upward(div[class="flex flex-col gap-1.5"
 ! Block 'Switch to Professional' button on 'Edit profile' menu
 x.com##a[href="/i/flow/convert_to_professional?requested_variant=editprofile"][data-slot="xds-button"]:upward(div[class="flex flex-wrap gap-2"])
 ! Block 'X Money' button on profile preview
-x.com##button[aria-label="X Money"][data-slot="xds-button"]:upward(1)
+x.com##button[aria-label="Send money"][data-slot="xds-button"]:upward(div[class="flex not-has-[>:not(template)]:hidden"])
 
 ! Block 'Profile Summary' button on hover
 x.com##span:has-text("Profile Summary"):upward(button[class*="x-button"])
