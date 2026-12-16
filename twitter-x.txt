@@ -4,183 +4,125 @@
 ! Expires: 1 day (auto-update time)
 
 !! SIDEBAR
-! Block Follow sidebar button (not always visible)
-x.com##[aria-label="Primary"]>[aria-label="Follow"][href="/i/connect_people"]
-! Block Grok sidebar button
-x.com##[aria-label="Primary"]>[aria-label="Grok"][href="/i/grok"]
-! Block Communities sidebar button (not always visible)
-x.com##[aria-label="Primary"]>[aria-label="Communities"][href*="/communities"]
-! Block Premium sidebar button
-x.com##[aria-label="Primary"]>[aria-label="Premium"][href="/i/premium_sign_up"]
-! Block Jobs sidebar button (not always visible)
-x.com##[aria-label="Primary"]>[href="/jobs"]
-! Block Premium Business sidebar button (not always visible)
-x.com##[aria-label="Primary"]>[href="/i/verified-orgs-signup"]
 ! Block Calls sidebar button
-x.com##[aria-label="Primary"]>[aria-label="Calls"][href="/i/calls"]
+x.com##nav[aria-label="Primary"]>[aria-label="Calls"][href="/i/calls"]
+! Block Grok sidebar button
+x.com##nav[aria-label="Primary"]>[aria-label="Grok"][href="/i/grok"]
 ! Block Money sidebar button
-x.com##[aria-label="Primary"]>[aria-label="Money"][href="/i/money"]
-! Block Creator Studio sidebar and dropdown button
-x.com##[aria-label="Primary"]>[href="/i/jf/creators/studio"]
+x.com##nav[aria-label="Primary"]>[aria-label="Money"][href="/i/money"]
+! Block Articles sidebar button
+x.com##nav[aria-label="Primary"]>[aria-label="Articles"][href="/compose/articles"]
+! Block Premium sidebar button
+x.com##nav[aria-label="Primary"]>[aria-label="Premium"][href="/i/premium_sign_up"]
+! Block Creator Studio sidebar button
+x.com##nav[aria-label="Primary"]>[aria-label="Creator Studio"][href="/i/jf/creators/studio"]
 
-! Block Premium sidebar dropdown button
-x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/premium_sign_up"]:upward(1)
-! Block Communities sidebar dropdown button
-x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href*="/communities"]:upward(1)
-! Block Monetization sidebar dropdown button (not always visible)
-x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/monetization"]:upward(1)
-! Block Creator Studio dropdown button
-x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/jf/creators/studio"]:upward(1)
-! Block Business sidebar dropdown button (not always visible)
-x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/verified-orgs-signup"]:upward(1)
-! Block Ads sidebar dropdown button
-x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="https://ads.x.com/?ref=gl-tw-tw-twitter-ads-rweb"]:upward(1)
+! Block Communities dropdown button
+x.com##div:has-text("Communities"):upward(div>a[role="menuitem"])
+! Block Community Notes dropdown button
+x.com##div:has-text("Community Notes"):upward(div>a[role="menuitem"])
+! Block Business dropdown button
+x.com##div:has-text("Business"):upward(div>a[role="menuitem"])
+! Block Ads dropdown button
+x.com##div:has-text("Ads"):upward(div>a[role="menuitem"])
 
 !! RIGHT BANNER
-! Block various Premium advertisements
-x.com##[aria-label="Expiring soon!"]:upward(2)
-x.com##[aria-label="Offer extended!"]:upward(2)
-x.com##[aria-label="Ending today!"]:upward(2)
-x.com##[aria-label="40% off Premium "]:upward(2)
-x.com##[aria-label="Thanksgiving offer"]:upward(2)
 ! Block 'Subscribe to Premium' advertisement
-x.com##[aria-label="Subscribe to Premium"]:upward(2)
-! Block Premium upsell advertisement
-x.com##[data-testid="super-upsell-UpsellCardRenderProperties"]:upward(2)
-! Block 'Introducing Image 2.0, from Grok'
-x.com##[aria-label="Introducing Image 2.0, from Grok"]:upward(1)
-
-! Block 'Today's News'
-x.com##[data-testid="news_sidebar"]:upward(1)
-! Block 'What's happening'
-x.com##[aria-label="Timeline: Trending now"]:upward(2)
+x.com##h2:has-text("Subscribe to Premium"):upward(section[class*="data-sidebar-fill"])
+! Block 'Today’s News'
+x.com##h2:has-text("Today’s News"):upward(section[class*="data-sidebar-fill"])
+! Block 'What’s happening'
+x.com##h2:has-text("What’s happening"):upward(section[class*="data-sidebar-fill"])
+! Block 'NFL' section
+x.com##h2:has-text("NFL"):upward(section)
 ! Block 'Who to follow'
-x.com##[aria-label="Who to follow"]:upward(2)
-x.com##[data-testid="whoToFollowSspAd"]
+x.com##h2:has-text("Who to follow"):upward(section[class*="data-who-to-follow"])
+! Block 'You might like'
+x.com##h2:has-text("You might like"):upward(section[class*="data-who-to-follow"])
 
 !! HOME
 ! Block Grok button (the one above the Chat button)
-x.com##[class="css-g5y9jx r-633pao r-173mn98 r-6gpygo r-1va2g9v r-bnwqim"][data-testid="GrokDrawer"]:upward(2)
-x.com##[class="css-g5y9jx r-633pao r-173mn98 r-6gpygo r-1rtiivn r-bnwqim"][data-testid="GrokDrawer"]:upward(2)
+x.com##button[aria-label="Expand Grok"]:upward(1)
 
-! Block Grok 'Generate image' button on tweet composer
-x.com##[aria-label="Generate image"][data-testid="grokImgGen"]:upward(3)
-! Block 'Upgrade to Premium' advertisement when writing over 280 characters in tweet composer
-x.com##[href="/i/premium_sign_up?referring_page=post-composer"]:upward(4)
+! Block 'Upgrade to Plus' advertisement when writing over 280 characters in tweet composer
+x.com##p:has-text("Upgrade to Plus to write longer posts and Articles."):upward(div[class="origin-top"])
 
 ! Block Grok 'Explain this post' button on tweets
-x.com##[aria-label="Grok actions"][type="button"]:upward(1)
-! Block views icon and number
-x.com##[href*="/analytics"][aria-label*="View post analytics"]:upward(1)
+x.com##button[aria-label="Explain this post"][type="button"]
 ! Block 'Edit image' button when hovering over tweets with images
-x.com##[href*="/i/grok-redirect"][aria-label*="Edit image"]:upward(2)
+x.com##a[href*="https://grok.com/imagine"]:upward(1)
 
 !! TWEETS
 ! Block 'Views' label
-x.com##[class="css-146c3p1 r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-a023e6 r-rjixqe r-16dba41 r-1loqt21"][href*="/analytics"]
-x.com##[class="css-g5y9jx r-1d09ksm r-18u37iz r-1wbh5a2 r-1471scf"]>[class="css-146c3p1 r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-a023e6 r-rjixqe r-16dba41 r-1q142lx r-n7gxbd"]
-! Block 'Subscribe to Premium to write your own longer posts' advertisement on long tweets (may have been removed)
-x.com##[aria-label="Subscribe to Premium to write your own longer posts"]:upward(2)
-! Block 'Get Verified with a blue check' advertisement on tweets from verified accounts (may have been removed)
-x.com##[aria-label="Get Verified with a blue check"]:upward(2)
-! Block 'Try Grok for free' ad under tweets that mention Grok
-x.com##div>span:has-text("Try Grok for free"):upward([data-testid="postCta"])
+x.com##div:has-text("Views"):upward(a[id*="base-ui"])
+x.com##span[class="shrink-0 px-1 last:hidden"]:has-text(·)
 
-! Block Grok 'Summarize' button on Article tweets
-x.com##[aria-label="Summarize"][type="button"]:upward(1)
-! Block 'Upgrade to Premium' advertisement when viewing an Article tweet in fullscreen
-x.com##[href="/i/premium_sign_up"]:upward([data-testid="twitterArticleReadView"]>[class="css-g5y9jx r-vmopo1"]>[class=css-g5y9jx])
-x.com##[href="/i/premium_sign_up"]:upward([data-testid="twitterArticleReadView"]>[class="css-g5y9jx r-1jnzvcq r-o8wjku r-vmopo1"]>[class=css-g5y9jx])
-! Block Grok summarization button when viewing an Article tweet in fullscreen
-x.com##[class="css-g5y9jx r-1awozwy r-18u37iz r-1cmwbt1"]>button[class="css-g5y9jx r-1otgn73 r-1loqt21 r-edyy15"]
-
-! Block 'More From This Author' section
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)+[class="css-g5y9jx"]:has([data-testid="tweet"])
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("See more"))
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("See more"))+[class="css-g5y9jx"]>[class="css-g5y9jx r-1adg3ll r-1ny4l3l"]:upward([class="css-g5y9jx"])
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("More From This Author"):upward([class="css-g5y9jx r-1adg3ll r-1ny4l3l"]):upward(1)+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([data-testid="tweet"])+[class="css-g5y9jx"]:has([class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("See more"))+[class="css-g5y9jx"]>[class="css-g5y9jx r-1adg3ll r-1ny4l3l"]:upward([class="css-g5y9jx"])+[class="css-g5y9jx"]>[class="css-g5y9jx r-1adg3ll r-1ny4l3l"]>[class="css-g5y9jx r-l00any r-109y4c4 r-1sw30gj"]:upward([class="css-g5y9jx"])
+! Block 'Views' icon on Article tweets and focused photos/videos
+x.com##a[aria-label*="View post analytics"][href*="/analytics"]:upward(div[class="min-w-0 flex-1"])
+x.com##a[aria-label*="View post analytics"][href*="/analytics"]:upward(div[class="flex min-w-0 flex-1"])
 
 !! TWEET DROPDOWN MENU
 ! Block 'Subscribe to [user]' button
-x.com##[data-testid="Dropdown"]>[data-testid="subscribe"]
-! Block 'Edit image' button
-x.com##[data-testid="Dropdown"]>[href*="grok.com/imagine"]
+x.com##div:has-text("Subscribe to"):upward(div>div[role="menuitem"])
 ! Block 'Highlight on your profile' button
-x.com##[data-testid="Dropdown"]>[data-testid="highlightUpsell"]
+x.com##div:has-text("Highlight on your profile"):upward(div>div[role="menuitem"])
 ! Block 'Write a Community Note' button
-x.com##[data-testid="Dropdown"]>[href*="/i/communitynotes/contribute/"]
+x.com##div:has-text("Write a Community Note"):upward(div>div[role="menuitem"])
 ! Block 'Request Community Note' button
-x.com##[data-testid="Dropdown"]>[href*="/i/communitynotes/noterequest/"]
-! Block 'Add to Bookmark Folder' button (currently only visible in fullscreen Article tweets)
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Add to Bookmark Folder"):upward([data-testid="Dropdown"]>[class="css-g5y9jx r-18u37iz r-1mmae3n r-3pj75a r-13qz1uu r-1loqt21 r-o7ynqc r-6416eg r-1ny4l3l"])
-! Block "Enhance your post with Grok" button (may have been removed)
-! x.com##[aria-label="Enhance your post with Grok"]:upward(1)
+x.com##div:has-text("Request a Community Note"):upward(div>div[role="menuitem"])
 
 !! PROFILE
 ! Block 'Get verified' advertisement on own profile
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Get verified for boosted replies, analytics, ad-free browsing, and more. Upgrade your profile now."):upward([class="css-g5y9jx r-1xpp3t0"])
+x.com##span:has-text("Get verified"):upward(a[data-slot="xds-button"])
 ! Block 'Get verified' advertisement on other verified profiles
-x.com##[data-testid="verified_profile_visitor_upsell"]
+x.com##p:has-text("Get verified like"):upward(div[class="mx-4 my-3"])
 ! Block 'X Money' button on own profile
-x.com##[class="css-g5y9jx r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-6gpygo r-1wron08 r-2yi16 r-1qi8awa r-1loqt21 r-o7ynqc r-6416eg r-1ny4l3l"][aria-label="X Money"]
+x.com##button[aria-label="Send money"][data-slot="xds-button"]
 
-! Block 'Subscribe to Premium' button when on own profile's 'Highlights' tab
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Subscribe to Premium"):upward([data-testid="empty_state_button_text"][href="/i/premium_sign_up"])
-! Block 'Upgrade to Premium' button when on own profile's 'Highlights' tab
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Upgrade to Premium"):upward([data-testid="empty_state_button_text"][href="/i/premium_sign_up"])
-
-! Block 'Edit your photo with Imagine' label on 'Edit profile' menu
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Edit your photo with Imagine"):upward(3)
 ! Block 'Edit with Imagine' button over banner on 'Edit profile' menu
-x.com##[aria-label="Edit with Imagine"]
+x.com##button[aria-label="Edit with Imagine"]
+! Block 'Work experience' button on 'Edit profile' menu
+x.com##span:has-text("Work experience"):upward(div[class="flex flex-col gap-1.5"])
 ! Block 'Switch to Professional' button on 'Edit profile' menu
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Switch to professional"):upward([href="/i/flow/convert_to_professional"])
+x.com##a[href="/i/flow/convert_to_professional?requested_variant=editprofile"][data-slot="xds-button"]:upward(div[class="flex flex-wrap gap-2"])
+! Block 'X Money' button on profile preview
+x.com##button[aria-label="X Money"][data-slot="xds-button"]:upward(1)
 
 ! Block 'Profile Summary' button on hover
-x.com##span:has-text("Profile Summary"):upward([class="css-g5y9jx r-1777fci r-1wzrnnt"])
-x.com##span:has-text("Profile Summary"):upward([class="css-g5y9jx r-xoduu5 r-1777fci r-1wzrnnt"])
-! Block 'Profile Summary' Grok button on profile
-x.com##[aria-label="Profile Summary"]
-! Block verification upsell on verified profiles
-x.com##[data-testid="verified_profile_visitor_upsell"]
+x.com##span:has-text("Profile Summary"):upward(button[class*="x-button"])
+! Block 'Profile Summary' Grok button on top of profile page
+x.com##button[aria-label="Grok"][data-slot="xds-button"]
 ! Block blue checkmark advertisement when clicking on blue checkmark
-x.com##[href="/i/premium_sign_up?referring_page=verification_reason_dialog"]
-
-! Block 'It's Premium's Anniversary!' advertisement (may have been removed)
-! x.com##div>a:has-text("It’s Premium’s Anniversary!"):upward(3)
-! Block "You aren’t verified - now 30% off" advertisement (may have been removed)
-! x.com##span:has-text("You aren’t verified - now 30% off"):upward(5)
+x.com##span:has-text("Upgrade to get verified"):upward(button[data-slot="xds-button"])
+! Block 'X Money' button on profile preview
+x.com##a[data-slot="xds-button"]:upward(1)
 
 !! EXPLORE
-! Block "Dream Up a Starlink Ad with Grok for the Big Game" advertisement
-x.com##[href="https://x.com/i/jf/contests/starlink"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-! Block 'Sports'
-x.com##[class="jf-element text-text jd9ier0 ju5bwyg0 j-l98t0b0 j-53n1bs12 j-g04ith13 j-4t3tug11"]>[class="jf-element line-clamp-1"]:has-text("Sports"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-x.com##[class="jf-element flex jy49p8z0 jfa278c0 j-fthzbj0 j-48ugzz0 j7rfs230 j-3ejl4n12 joqoyoj12 j-3t7r0612 j-cw4uj611 j-1ks5sb11 j-4xjx2m11 j-2hi02m13 j-g88q1q13"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-! Block event window (used only for advertisements now) and unclickable ellipsis menu
-x.com##[data-testid="eventHero"]:upward(3)
 ! Block 'Today's News'
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Today's News"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-x.com##[class="css-g5y9jx r-6koalj r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
+x.com##h2>span:has-text("Today's news"):upward(li[data-index])
 ! Block trends
-! x.com##[class="css-g5y9jx r-6koalj r-1mmae3n r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
+! x.com##div[data-href*="src=trend_click"]>a[href*="/search"]:upward(li[data-index])
 ! Block 'Who to Follow'
-x.com##[class="css-146c3p1 r-8akbws r-krxsd3 r-dnmrzs r-1udbk01 r-1udh08x r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-adyw6z r-135wba7 r-1vr29t4 r-1kihuf0"]>span:has-text("Who to follow"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-x.com##[class="css-g5y9jx r-1mmae3n r-3pj75a r-1loqt21 r-o7ynqc r-6416eg r-1ny4l3l"][data-testid="UserCell"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-x.com##[class="css-g5y9jx r-w7s2jr r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/connect_people"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-! Block 'Posts For You'
-x.com##[class="css-146c3p1 r-8akbws r-krxsd3 r-dnmrzs r-1udbk01 r-1udh08x r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-adyw6z r-135wba7 r-1vr29t4 r-1kihuf0"]>span:has-text("Posts For You"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-x.com##[class="css-g5y9jx r-18u37iz r-1udh08x r-1c4vpko r-1c7gwzm r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-! Block 9 pixel padding underneath navigation tabs
-x.com##[class="css-g5y9jx"][style*="translateY(0px)"]>[class="css-g5y9jx r-1adg3ll r-1ny4l3l"]>[class="css-g5y9jx r-l00any r-109y4c4 r-1sw30gj"]
+x.com##h2>span:has-text("Who to follow"):upward(li[data-index])
+! Block 'What’s happening' (TODO: also disable infinite scroll)
+x.com##h2>span:has-text("What’s happening"):upward(li[data-index])
+x.com##li[data-index]:has(div[role="article"]):matches-path(/explore)
+
+! Block 'Trending' tab
+! x.com##a[role="tab"][href="/explore/tabs/trending"]
+! Block 'Global Trending' section in Trending tab
+x.com##p:has-text("Global Trending"):upward(li[data-index])
+! Block 'News' tab
+x.com##a[role="tab"][href="/explore/tabs/news"]
+! Block 'Sports' tab
+x.com##a[role="tab"][href="/explore/tabs/sports"]
 
 !! SETTINGS
-! Block 'Monetization' button (redirects to Creator Studio menu)
-x.com##[data-testid="activeRoute"]>[href="/settings/monetization"]
 ! Block 'Premium' button
-x.com##[data-testid="activeRoute"]>[href="/i/premium_sign_up?referring_page=settings"]
-! Block 'Creator Subscriptions' button
-x.com##[data-testid="activeRoute"]>[href="/settings/manage_subscriptions"]
+x.com##a[href="/i/premium_sign_up?referring_page=settings"]:upward(li[class="mt-1 first:mt-0"])
+
+!! LOGGED OUT
+! Block 'Scan to get the app' button when logged out
+x.com##span:has-text("Scan to get the app"):upward(1)
+! Block 'Continue to X' pointer animation when logged out
+x.com##span[class="animate-enter-fade pointer-events-none absolute inset-s-1/2 top-1/2 ms-14 h-0 w-0 [--enter-delay:1.1s] motion-reduce:hidden"]
