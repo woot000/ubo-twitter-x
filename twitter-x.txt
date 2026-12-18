@@ -77,6 +77,8 @@ x.com##div:has-text("Request a Community Note"):upward(div>div[role="menuitem"])
 !! PROFILE
 ! Block 'Get verified' advertisement on own profile
 x.com##span:has-text("Get verified"):upward(a[data-slot="xds-button"])
+! Block 'You aren't verified yet' advertisement on own profile
+x.com##div[class="mx-4 my-3"]:has(div[data-slot="xds-callout"]>div[data-slot="xds-callout-body"]>p:has-text("You aren’t verified yet"))
 ! Block 'Get verified' advertisement on other verified profiles
 x.com##p:has-text("Get verified like"):upward(div[class="mx-4 my-3"])
 ! Block 'X Money' button on own profile
@@ -97,8 +99,6 @@ x.com##span:has-text("Profile Summary"):upward(button[class*="x-button"])
 x.com##button[aria-label="Grok"][data-slot="xds-button"]
 ! Block blue checkmark advertisement when clicking on blue checkmark
 x.com##span:has-text("Upgrade to get verified"):upward(button[data-slot="xds-button"])
-! Block 'X Money' button on profile preview
-x.com##a[data-slot="xds-button"]:upward(1)
 
 !! EXPLORE
 ! Block 'Today's News'
