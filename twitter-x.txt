@@ -19,6 +19,14 @@ x.com##nav[aria-label="Primary"]>[aria-label="Creator Studio"][href="/i/jf/creat
 
 ! Block Communities dropdown button
 x.com##div:has-text("Communities"):upward(div>a[role="menuitem"])
+! Block Calls dropdown button
+x.com##div:has-text("Calls"):upward(div>a[role="menuitem"])
+! Block Money dropdown button
+x.com##div:has-text("Money"):upward(div>a[role="menuitem"])
+! Block Creator Studio dropdown button
+x.com##div:has-text("Creator Studio"):upward(div>a[role="menuitem"])
+! Block Articles dropdown button
+x.com##div:has-text("Articles"):upward(div>a[role="menuitem"])
 ! Block Community Notes dropdown button
 x.com##div:has-text("Community Notes"):upward(div>a[role="menuitem"])
 ! Block Business dropdown button
