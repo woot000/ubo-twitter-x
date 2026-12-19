@@ -22,6 +22,8 @@ x.com##[aria-label="Primary"]>[aria-label="Calls"][href="/i/calls"]
 x.com##[aria-label="Primary"]>[aria-label="Money"][href="/i/money"]
 ! Block Creator Studio sidebar and dropdown button
 x.com##[aria-label="Primary"]>[href="/i/jf/creators/studio"]
+! Block Articles sidebar button
+x.com##[aria-label="Primary"]>[href="/compose/articles"]
 
 ! Block Premium sidebar dropdown button
 x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/premium_sign_up"]:upward(1)
@@ -35,6 +37,8 @@ x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt
 x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/verified-orgs-signup"]:upward(1)
 ! Block Ads sidebar dropdown button
 x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="https://ads.x.com/?ref=gl-tw-tw-twitter-ads-rweb"]:upward(1)
+! Block Articles sidebar button
+x.com##[class="css-g5y9jx r-16y2uox r-dnmrzs r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/compose/articles"]:upward(1)
 
 !! RIGHT BANNER
 ! Block various Premium advertisements
@@ -162,8 +166,8 @@ x.com##[class="jf-element text-text jd9ier0 ju5bwyg0 j-l98t0b0 j-53n1bs12 j-g04i
 x.com##[class="jf-element flex jy49p8z0 jfa278c0 j-fthzbj0 j-48ugzz0 j7rfs230 j-3ejl4n12 joqoyoj12 j-3t7r0612 j-cw4uj611 j-1ks5sb11 j-4xjx2m11 j-2hi02m13 j-g88q1q13"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 ! Block event window (used only for advertisements now) and unclickable ellipsis menu
 x.com##[data-testid="eventHero"]:upward(3)
-! Block 'Today's News'
-x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Today's News"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
+! Block 'Today's news'
+x.com##[class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"]:has-text("Today's news"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 x.com##[class="css-g5y9jx r-6koalj r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 ! Block trends
 ! x.com##[class="css-g5y9jx r-6koalj r-1mmae3n r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
@@ -171,8 +175,8 @@ x.com##[class="css-g5y9jx r-6koalj r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt2
 x.com##[class="css-146c3p1 r-8akbws r-krxsd3 r-dnmrzs r-1udbk01 r-1udh08x r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-adyw6z r-135wba7 r-1vr29t4 r-1kihuf0"]>span:has-text("Who to follow"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 x.com##[class="css-g5y9jx r-1mmae3n r-3pj75a r-1loqt21 r-o7ynqc r-6416eg r-1ny4l3l"][data-testid="UserCell"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 x.com##[class="css-g5y9jx r-w7s2jr r-3pj75a r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"][href="/i/connect_people"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
-! Block 'Posts For You'
-x.com##[class="css-146c3p1 r-8akbws r-krxsd3 r-dnmrzs r-1udbk01 r-1udh08x r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-adyw6z r-135wba7 r-1vr29t4 r-1kihuf0"]>span:has-text("Posts For You"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
+! Block 'What’s happening'
+x.com##[class="css-146c3p1 r-8akbws r-krxsd3 r-dnmrzs r-1udbk01 r-1udh08x r-bcqeeo r-1ttztb7 r-qvutc0 r-1qd0xha r-adyw6z r-135wba7 r-1vr29t4 r-1kihuf0"]>span:has-text("What’s happening"):upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 x.com##[class="css-g5y9jx r-18u37iz r-1udh08x r-1c4vpko r-1c7gwzm r-o7ynqc r-6416eg r-1ny4l3l r-1loqt21"]:upward([aria-label="Timeline: Explore"]>div>[data-testid="cellInnerDiv"])
 ! Block 9 pixel padding underneath navigation tabs
 x.com##[class="css-g5y9jx"][style*="translateY(0px)"]>[class="css-g5y9jx r-1adg3ll r-1ny4l3l"]>[class="css-g5y9jx r-l00any r-109y4c4 r-1sw30gj"]
